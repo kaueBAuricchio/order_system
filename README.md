@@ -10,7 +10,7 @@ Clone or extract this repository into a folder.
 Install dependencies:
 flutter pub get
 
-Structure
+### Structure
 
 lib/
 ├─ models/
@@ -24,7 +24,7 @@ lib/
 test/                  # Testes unitários (pricing, validation, visibility, controller)
 
 
-Architectural Strategies
+#### Architectural Strategies
 
 OOP & GENERIC
 
@@ -59,7 +59,7 @@ Mixins & Extensions
 - Supported for validations and cross-sectional calculations.
   
 
-Dry Analysis 
+#### Dry Analysis 
 
 - Centralized validations in rules (IndustrialCertificationRule) and not duplicated in the UI.
 
@@ -69,7 +69,7 @@ Dry Analysis
   
 - Reuse: Any new product/rule can be plugged in without changing existing code (just inherit from Product or BusinessRule).
 
-Generics & Constraints
+#### Generics & Constraints
 
 - FormController<T extends Product> → only accepts products that inherit from Product.
 
