@@ -77,6 +77,6 @@ Mixins & Extensions
 
 - This prevents the use of invalid types at compile time (e.g., Repository<String> does not compile).
 
-  Screenshots
+ ### Screenshots
 
   <img width="352" height="784" alt="Captura de tela 2025-08-17 210120" src="https://github.com/user-attachments/assets/75a2e5d3-fe4b-4e91-bc34-43b0378c4a69" />
